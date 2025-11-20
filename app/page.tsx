@@ -1,9 +1,5 @@
-import React from 'react'
+import { ChatInterface } from "@/components/chat-interface"
 
-export default function page() {
-  return (
-    <h1 className="text-3xl font-bold underline">
-      Hello world!
-    </h1>
-  )
+export default function Page() {
+  return <ChatInterface />
 }
